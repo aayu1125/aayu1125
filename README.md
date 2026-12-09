@@ -5,7 +5,7 @@
 
 <!-- Animated typing text -->
 <a href="https://github.com/aayu1125">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F5E9D3&center=true&vCenter=true&width=640&height=45&lines=Hi%2C+I'm+Deepak+Kumar+Kalwar+%F0%9F%91%8B;IT+Student+%7C+Web+Developer;SEO+Content+Strategist;Building+projects+one+commit+at+a+time" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F5E9D3&center=true&vCenter=true&width=640&height=45&lines=Hi%2C+I'm+Deepak+Kumar+Kalwar+%F0%9F%91%8B;IT+Student+%7C+Web+Developer;Django+%26+JavaScript+Developer;Building+projects+one+commit+at+a+time" alt="Typing animation" />
 </a>
 
 <br/>
