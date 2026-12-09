@@ -33,25 +33,43 @@
 
 </div>
 
-## 🛠️ Tech Stack
-
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=F5E9D3&center=true&vCenter=true&repeat=true&width=420&height=55&lines=%F0%9F%9B%A0%EF%B8%8F+Tech+Stack" alt="Tech Stack" />
+
+<br/><br/>
 
 **💻 Languages**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=python,js,html,css,java&theme=dark" alt="Languages" />
+
+<br/><br/>
 
 **🎨 Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" alt="Frontend" />
+
+<br/><br/>
 
 **⚙️ Backend**
 
-<img src="https://skillicons.dev/icons?i=django,python&theme=dark" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=python,django,sqlite,postgres&theme=dark" alt="Backend" />
 
-**🧰 Tools**
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools" />
+**🔧 Tools & Technologies**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Tools and technologies" />
+
+<br/><br/>
+
+**Python | Django | JavaScript | Bootstrap**<br/>
+**Frontend | Backend | REST APIs**<br/>
+**💻 Building | 🧠 Learning | 💡 Improving | 🚀 Creating**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f2a5c&height=3" width="70%" alt="divider" />
 
 </div>
 
