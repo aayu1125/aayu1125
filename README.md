@@ -83,7 +83,7 @@
 
 Deepak Kumar Kalwar's coding activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aayu1125&bg_color=0b1020&color=F5E9D3&line=3b82f6&point=F5E9D3&area=true&area_color=2563eb&hide_border=true&radius=12" width="95%" alt="Contribution graph" />
+<img src="assets/contributions.svg" width="95%" alt="Contribution graph" />
 
 <br/>
 
