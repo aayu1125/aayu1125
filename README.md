@@ -1,43 +1,50 @@
-<!-- Banner -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05080f,50:0f2a5c,100:2563eb&height=210&section=header&text=Welcome%20to%20my%20profile&fontSize=42&fontColor=F5E9D3&fontAlignY=40&animation=fadeIn" alt="Welcome banner" />
 
-<!-- Animated typing text -->
-<a href="https://github.com/aayu1125">
+<a href="https://deepak-portfolio-inky.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F5E9D3&center=true&vCenter=true&width=640&height=45&lines=Hi%2C+I'm+Deepak+Kumar+Kalwar+%F0%9F%91%8B;IT+Student+%7C+Web+Developer;Django+%26+JavaScript+Developer;Building+projects+one+commit+at+a+time" alt="Typing animation" />
 </a>
 
 <br/>
 
+<a href="https://deepak-portfolio-inky.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1d4ed8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/deepak-kumar-kalwar-01a566411/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:roy353858@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
 ![Profile Views](https://komarev.com/ghpvc/?username=aayu1125&color=2563eb&style=flat-square&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/aayu1125?style=flat-square&color=0f2a5c&labelColor=05080f)
 
+<img src="assets/divider.svg" width="85%" alt="divider" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=F5E9D3&center=true&vCenter=true&repeat=true&width=480&height=55&lines=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+About+Me" alt="heading" />
+
 </div>
 
----
-
-## 👨‍💻 About Me
+<div align="center">
 
 **I'm Deepak Kumar Kalwar** — IT Student • Web Developer • Django Developer
 
-> Passionate about web development and turning ideas into clean, useful projects, while learning something new from every challenge. 🚀
+*Passionate about web development and turning ideas into clean, useful projects, while learning something new from every challenge.*
 
-- 🎓 BSc (Hons) in Information Technology — Infomax College of IT and Management, Pokhara (graduating 2027)
-- 🌐 Building with HTML5, CSS3, JavaScript and Django
-- 📍 Pokhara, Nepal 🇳🇵
+<br/>
 
-<div align="center">
+| | |
+|---|---|
+| 🎓 **Education** | BSc (Hons) in Information Technology — Infomax College of IT and Management (graduating 2027) |
+| 🌐 **Building with** | HTML5 · CSS3 · JavaScript · Django |
+| 🔎 **Also knows** | SEO fundamentals |
+| 📍 **Location** | Pokhara, Nepal 🇳🇵 |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f2a5c&height=3" width="70%" alt="divider" />
+<br/>
 
-</div>
+<img src="assets/divider.svg" width="85%" alt="divider" />
 
-<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=F5E9D3&center=true&vCenter=true&repeat=true&width=420&height=55&lines=%F0%9F%9B%A0%EF%B8%8F+Tech+Stack" alt="heading" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=F5E9D3&center=true&vCenter=true&repeat=true&width=420&height=55&lines=%F0%9F%9B%A0%EF%B8%8F+Tech+Stack" alt="Tech Stack" />
-
-<br/><br/>
+<br/>
 
 **💻 Languages**
 
@@ -69,33 +76,27 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f2a5c&height=3" width="70%" alt="divider" />
+<img src="assets/divider.svg" width="85%" alt="divider" />
 
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f2a5c&height=3" width="70%" alt="divider" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1500&color=F5E9D3&center=true&vCenter=true&width=520&height=50&lines=%F0%9F%8C%90+GitHub+Contributions" alt="GitHub Contributions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=F5E9D3&center=true&vCenter=true&repeat=true&width=560&height=55&lines=%F0%9F%8C%90+GitHub+Contributions" alt="heading" />
 
 Deepak Kumar Kalwar's coding activity
 
 <img src="assets/contributions.svg" width="95%" alt="Contribution graph" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/aayu1125"><img src="https://img.shields.io/badge/%F0%9F%8C%90_VIEW_INTERACTIVE_CONTRIBUTION_CALENDAR-2563eb?style=for-the-badge&labelColor=0f2a5c" alt="Contribution calendar" /></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f2a5c&height=3" width="70%" alt="divider" />
+<img src="assets/divider.svg" width="85%" alt="divider" />
 
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=F5E9D3&center=true&vCenter=true&repeat=true&width=520&height=55&lines=%F0%9F%9A%80+Featured+Projects" alt="heading" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1500&color=F5E9D3&center=true&vCenter=true&width=520&height=50&lines=%F0%9F%9A%80+Featured+Projects" alt="Featured Projects" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5E9D3,100:F5E9D3&height=4" width="55%" alt="line" />
 
 ## 🏔️ TrekNepal
 
@@ -105,12 +106,14 @@ Deepak Kumar Kalwar's coding activity
 
 A full-stack Django web application for exploring treks in Nepal, with day-by-day itineraries, photo galleries, reviews, a travel blog and a secure REST API.
 
-<img src="https://img.shields.io/badge/Django-0f2a5c?style=flat-square&logo=django&logoColor=F5E9D3" alt="Django" />
-<img src="https://img.shields.io/badge/Python-2563eb?style=flat-square&logo=python&logoColor=F5E9D3" alt="Python" />
-<img src="https://img.shields.io/badge/Bootstrap-0b1020?style=flat-square&logo=bootstrap&logoColor=F5E9D3" alt="Bootstrap" />
-<img src="https://img.shields.io/badge/PostgreSQL-2563eb?style=flat-square&logo=postgresql&logoColor=F5E9D3" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/JWT-0f2a5c?style=flat-square&logo=jsonwebtokens&logoColor=F5E9D3" alt="JWT" />
-<img src="https://img.shields.io/badge/REST_API-0b1020?style=flat-square&logo=fastapi&logoColor=F5E9D3" alt="REST API" />
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/JWT-F59E0B?style=flat-square&logo=jsonwebtokens&logoColor=black" alt="JWT" />
+<img src="https://img.shields.io/badge/REST_API-0EA5A4?style=flat-square&logo=fastapi&logoColor=white" alt="REST_API" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
 
 <br/><br/>
 
@@ -125,32 +128,43 @@ A full-stack Django web application for exploring treks in Nepal, with day-by-da
 
 <br/>
 
-<a href="https://github.com/aayu1125/treknepal"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-0f2a5c?style=for-the-badge&logo=github&logoColor=F5E9D3" alt="Explore project" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5E9D3,100:F5E9D3&height=3" width="60%" alt="divider" />
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,100:0f2a5c&height=3" width="70%" alt="divider" />
+<a href="https://github.com/aayu1125/treknepal"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-1e3a8a?style=for-the-badge&logo=github&logoColor=F5E9D3" alt="Explore project" /></a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1500&color=F5E9D3&center=true&vCenter=true&width=520&height=50&lines=%E2%98%81%EF%B8%8F+Connect+With+Me" alt="Connect With Me" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5E9D3,100:F5E9D3&height=4" width="55%" alt="line" />
 
 <br/>
 
-<a href="mailto:roy353858@gmail.com"><img src="https://img.shields.io/badge/Email-2563eb?style=for-the-badge&logo=gmail&logoColor=F5E9D3" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/deepak-kumar-kalwar-01a566411/"><img src="https://img.shields.io/badge/LinkedIn-0f2a5c?style=for-the-badge&logo=linkedin&logoColor=F5E9D3" alt="LinkedIn" /></a>
-<a href="https://github.com/aayu1125"><img src="https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge&logo=github&logoColor=F5E9D3" alt="GitHub" /></a>
-<a href="https://deepak-portfolio-inky.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1d4ed8?style=for-the-badge&logo=vercel&logoColor=F5E9D3" alt="Portfolio" /></a>
+<img src="assets/divider.svg" width="85%" alt="divider" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=F5E9D3&center=true&vCenter=true&repeat=true&width=480&height=55&lines=%F0%9F%8E%93+Certifications" alt="heading" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Red_Hat-RH124-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="Red_Hat-RH124" />
+<img src="https://img.shields.io/badge/Swift_Academy-Django-2563EB?style=for-the-badge&logo=django&logoColor=white" alt="Swift_Academy-Django" />
+
+<br/><br/>
+
+Red Hat System Administration I (RH124) &nbsp;•&nbsp; Django course certificate from Swift Academy
+
+<br/><br/>
+
+<img src="assets/divider.svg" width="85%" alt="divider" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=F5E9D3&center=true&vCenter=true&repeat=true&width=480&height=55&lines=%E2%98%81%EF%B8%8F+Connect+With+Me" alt="heading" />
+
+<br/>
+
+<a href="mailto:roy353858@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/deepak-kumar-kalwar-01a566411/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/aayu1125"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://deepak-portfolio-inky.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1d4ed8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 <br/><br/>
 
 **Let's connect, collaborate and build something meaningful together.**
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=aayu1125&color=2563eb&style=flat-square&label=PROFILE+VIEWS)
 
 <br/>
 
