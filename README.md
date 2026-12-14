@@ -25,7 +25,7 @@
 
 <div align="center">
 
-**I'm Deepak Kumar Kalwar** — IT Student • Web Developer • Django Developer
+**I'm Deepak Kumar Kalwar** — IT Student • Full-Stack Developer • Django Developer
 
 *Passionate about web development and turning ideas into clean, useful projects, while learning something new from every challenge.*
 
@@ -33,7 +33,7 @@
 
 | | |
 |---|---|
-| 🎓 **Education** | BSc (Hons) in Information Technology — Infomax College of IT and Management (graduating 2027) |
+| 🎓 **Education** | BSc (Hons) in Information Technology — Asia Pacific University (APU) (graduating 2027) |
 | 🌐 **Building with** | HTML5 · CSS3 · JavaScript · Django |
 | 🔎 **Also knows** | SEO fundamentals |
 | 📍 **Location** | Pokhara, Nepal 🇳🇵 |
@@ -48,19 +48,19 @@
 
 **💻 Languages**
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css,java&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,java&theme=dark" alt="Languages" />
 
 <br/><br/>
 
 **🎨 Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap&theme=dark" alt="Frontend" />
 
 <br/><br/>
 
 **⚙️ Backend**
 
-<img src="https://skillicons.dev/icons?i=python,django,sqlite,postgres&theme=dark" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=python,django,nodejs,express,sqlite,postgres&theme=dark" alt="Backend" />
 
 <br/><br/>
 
@@ -97,6 +97,75 @@ Deepak Kumar Kalwar's coding activity
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5E9D3,100:F5E9D3&height=4" width="55%" alt="line" />
+
+## 🎞️ Tapedeck
+
+---
+
+### 🧪 Reliability Testing for AI Agents
+
+Records AI agent runs, turns failures into replayable tests, and breaks the agent's tools on purpose (timeouts, empty or malformed results) to give a 0–100 reliability score for CI.
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" alt="Fastify" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+
+<br/><br/>
+
+| Feature | Description |
+|---|---|
+| 🎙️ Record | SDK captures model and tool calls and redacts secrets |
+| ▶️ Replay | Any run becomes an offline test with no API cost |
+| 💥 Chaos | Breaks tool results one at a time to find weak spots |
+| 📊 Score | One 0–100 reliability score, badge and CI gate |
+| 🖥️ Dashboard | Run timeline, grouped failures and score trend |
+
+<br/>
+
+<a href="https://github.com/aayu1125/tapedeck"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-1e3a8a?style=for-the-badge&logo=github&logoColor=F5E9D3" alt="Explore project" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5E9D3,100:F5E9D3&height=4" width="55%" alt="line" />
+
+<br/>
+
+## 📚 AssignDesk
+
+---
+
+### 🏫 Assignment Management System
+
+A full-stack assignment platform with separate student, teacher and administrator logins, timed attempts, auto-marked MCQs, marking criteria and a teacher-controlled AI study helper.
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/JWT-F59E0B?style=flat-square&logo=jsonwebtokens&logoColor=black" alt="JWT" />
+
+<br/><br/>
+
+| Feature | Description |
+|---|---|
+| ⏱️ Timed work | Timed attempts and auto-marked MCQs |
+| 🧾 Criteria | Students see how work will be marked |
+| 🔔 Alerts | Notifications, calendar and gradebook |
+| 🤖 AI helper | Teachers choose whether AI help is allowed |
+| 🔐 Roles | Student, teacher and administrator logins |
+
+<br/>
+
+<a href="https://github.com/aayu1125/assigndesk"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-1e3a8a?style=for-the-badge&logo=github&logoColor=F5E9D3" alt="Explore project" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5E9D3,100:F5E9D3&height=4" width="55%" alt="line" />
+
+<br/>
 
 ## 🏔️ TrekNepal
 
