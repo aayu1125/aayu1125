@@ -98,6 +98,39 @@ Deepak Kumar Kalwar's coding activity
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5E9D3,100:F5E9D3&height=4" width="55%" alt="line" />
 
+## 🛡️ Sallyport
+
+---
+
+### 🔐 Security Gate for AI Agent Tools
+
+Sits between an AI agent and its MCP tools. Blocks data leaks that happen across several tool calls, hides tools that secretly change, asks a person before risky actions, and keeps a tamper-evident log.
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="MCP" />
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+
+<br/><br/>
+
+| Feature | Description |
+|---|---|
+| 🧠 Session memory | Blocks outbound tools after private data and untrusted content were both seen |
+| 🪤 Rug pull defence | Hides a tool whose description changes after approval |
+| 🧪 Simulator | Replays past calls against a new policy before rollout |
+| 🔗 Audit log | Hash-chained, so edits are detected |
+| ✋ Approvals | Dashboard for human yes or no |
+
+<br/>
+
+<a href="https://github.com/aayu1125/sallyport"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-1e3a8a?style=for-the-badge&logo=github&logoColor=F5E9D3" alt="Explore project" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5E9D3,100:F5E9D3&height=4" width="55%" alt="line" />
+
+<br/>
+
 ## 🎞️ Tapedeck
 
 ---
